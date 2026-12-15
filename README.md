@@ -60,7 +60,7 @@ iris-flower-classification/
 ## How to run
 
 ```bash
-git clone https://github.com/<your-username>/iris-flower-classification.git
+git clone https://github.com/NikhilKashyap09/iris-flower-classification.git
 cd iris-flower-classification
 pip install -r requirements.txt
 jupyter notebook iris_classification.ipynb
@@ -96,4 +96,4 @@ Python, NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, Jupyter
 
 ## Author
 
-Your Name · [GitHub](https://github.com/<your-username>)
+Your Name · [GitHub](https://github.com/NikhilKashyap09)
